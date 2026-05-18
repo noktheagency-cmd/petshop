@@ -1,0 +1,10 @@
+.next
+node_modules
+npm-debug.log*
+install.log
+.env.local
+.git
+.github
+coverage
+tests
+supabase
